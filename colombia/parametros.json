@@ -1,0 +1,243 @@
+{
+  "formato": 1,
+  "pais": "CO",
+  "actualizado": "2027-01-01",
+  "notas": "Montos en pesos; porcentajes en partes por millón (4 % = 40000). tablaSalud: el porcentaje del tramo más alto cuyo 'desdeSmmlv' supera el IBC (más de N salarios mínimos) se aplica a todo el IBC; vacía = porcSaludPpm. ipc: variación anual del IPC de diciembre a diciembre (DANE).",
+  "anios": [
+    {
+      "anio": 2026,
+      "uvt": 52374,
+      "smmlv": 1750905,
+      "auxilioTransporte": 249095,
+      "porcSaludPpm": 40000,
+      "tablaSalud": [],
+      "porcPensionPpm": 40000,
+      "topeIbcSmmlv": 25,
+      "tablaFsp": [
+        {
+          "desdeSmmlv": 4,
+          "porcPpm": 10000
+        },
+        {
+          "desdeSmmlv": 16,
+          "porcPpm": 12000
+        },
+        {
+          "desdeSmmlv": 17,
+          "porcPpm": 14000
+        },
+        {
+          "desdeSmmlv": 18,
+          "porcPpm": 16000
+        },
+        {
+          "desdeSmmlv": 19,
+          "porcPpm": 18000
+        },
+        {
+          "desdeSmmlv": 20,
+          "porcPpm": 20000
+        }
+      ],
+      "porcRentaExentaPpm": 250000,
+      "topeAnualRentaExentaUvt": 790,
+      "limiteGlobalPorcPpm": 400000,
+      "limiteGlobalAnualUvt": 1340,
+      "tablaRetencion": [
+        {
+          "desdeUvt": 0,
+          "hastaUvt": 95,
+          "tarifaPpm": 0,
+          "uvtAdicionales": 0
+        },
+        {
+          "desdeUvt": 95,
+          "hastaUvt": 150,
+          "tarifaPpm": 190000,
+          "uvtAdicionales": 0
+        },
+        {
+          "desdeUvt": 150,
+          "hastaUvt": 360,
+          "tarifaPpm": 280000,
+          "uvtAdicionales": 10
+        },
+        {
+          "desdeUvt": 360,
+          "hastaUvt": 640,
+          "tarifaPpm": 330000,
+          "uvtAdicionales": 69
+        },
+        {
+          "desdeUvt": 640,
+          "hastaUvt": 945,
+          "tarifaPpm": 350000,
+          "uvtAdicionales": 162
+        },
+        {
+          "desdeUvt": 945,
+          "hastaUvt": 2300,
+          "tarifaPpm": 370000,
+          "uvtAdicionales": 268
+        },
+        {
+          "desdeUvt": 2300,
+          "hastaUvt": null,
+          "tarifaPpm": 390000,
+          "uvtAdicionales": 770
+        }
+      ],
+      "redondeoRetencion": 1000,
+      "topeSubsidioTransporteSmmlv": 2,
+      "topeGmfBajoMontoUvt": 65,
+      "topeGmfAhorrosUvt": 350,
+      "incapHasta90Ppm": 666667,
+      "incapHasta180Ppm": 500000,
+      "incapDesde181Ppm": 500000,
+      "incapArlPpm": 1000000,
+      "incapDiasEmpleador": 2,
+      "incapPisoSmmlv": true,
+      "fuentes": [
+        "DIAN, Resolución 000238 de 2025 (UVT)",
+        "Auxilio de transporte 2026: $249.095"
+      ]
+    },
+    {
+      "anio": 2027,
+      "uvt": 55673,
+      "smmlv": 1927746,
+      "auxilioTransporte": 294254,
+      "porcSaludPpm": 40000,
+      "tablaSalud": [
+        {
+          "desdeSmmlv": 0,
+          "porcPpm": 40000
+        },
+        {
+          "desdeSmmlv": 3,
+          "porcPpm": 45000
+        },
+        {
+          "desdeSmmlv": 4,
+          "porcPpm": 55000
+        },
+        {
+          "desdeSmmlv": 10,
+          "porcPpm": 60000
+        },
+        {
+          "desdeSmmlv": 20,
+          "porcPpm": 65000
+        }
+      ],
+      "porcPensionPpm": 40000,
+      "topeIbcSmmlv": 25,
+      "tablaFsp": [
+        {
+          "desdeSmmlv": 4,
+          "porcPpm": 10000
+        },
+        {
+          "desdeSmmlv": 16,
+          "porcPpm": 12000
+        },
+        {
+          "desdeSmmlv": 17,
+          "porcPpm": 14000
+        },
+        {
+          "desdeSmmlv": 18,
+          "porcPpm": 16000
+        },
+        {
+          "desdeSmmlv": 19,
+          "porcPpm": 18000
+        },
+        {
+          "desdeSmmlv": 20,
+          "porcPpm": 20000
+        }
+      ],
+      "porcRentaExentaPpm": 250000,
+      "topeAnualRentaExentaUvt": 630,
+      "limiteGlobalPorcPpm": 400000,
+      "limiteGlobalAnualUvt": 1180,
+      "tablaRetencion": [
+        {
+          "desdeUvt": 0,
+          "hastaUvt": 65,
+          "tarifaPpm": 0,
+          "uvtAdicionales": 0
+        },
+        {
+          "desdeUvt": 65,
+          "hastaUvt": 95,
+          "tarifaPpm": 90000,
+          "uvtAdicionales": 0
+        },
+        {
+          "desdeUvt": 95,
+          "hastaUvt": 150,
+          "tarifaPpm": 190000,
+          "uvtAdicionales": 3
+        },
+        {
+          "desdeUvt": 150,
+          "hastaUvt": 360,
+          "tarifaPpm": 280000,
+          "uvtAdicionales": 13
+        },
+        {
+          "desdeUvt": 360,
+          "hastaUvt": 640,
+          "tarifaPpm": 330000,
+          "uvtAdicionales": 72
+        },
+        {
+          "desdeUvt": 640,
+          "hastaUvt": 945,
+          "tarifaPpm": 350000,
+          "uvtAdicionales": 164
+        },
+        {
+          "desdeUvt": 945,
+          "hastaUvt": 2300,
+          "tarifaPpm": 370000,
+          "uvtAdicionales": 271
+        },
+        {
+          "desdeUvt": 2300,
+          "hastaUvt": null,
+          "tarifaPpm": 390000,
+          "uvtAdicionales": 772
+        }
+      ],
+      "redondeoRetencion": 1000,
+      "topeSubsidioTransporteSmmlv": 2,
+      "topeGmfBajoMontoUvt": 65,
+      "topeGmfAhorrosUvt": 350,
+      "incapHasta90Ppm": 666667,
+      "incapHasta180Ppm": 500000,
+      "incapDesde181Ppm": 500000,
+      "incapArlPpm": 1000000,
+      "incapDiasEmpleador": 2,
+      "incapPisoSmmlv": true,
+      "fuentes": [
+        "Decreto 1985 de 2026 (salario mínimo)",
+        "Decreto 1986 de 2026 (auxilio de transporte)",
+        "DIAN, Resolución 000045 de 2026 (UVT)",
+        "Ley 2646 de 2026: art. 25 (salud por tramos), art. 47 (renta exenta 630 UVT), arts. 51-52 (límite global 1.180 UVT), art. 53 (tabla del art. 383)"
+      ]
+    }
+  ],
+  "ipc": {
+    "2018": 31800,
+    "2019": 38000,
+    "2020": 16100,
+    "2021": 56200,
+    "2022": 131200,
+    "2023": 92800,
+    "2024": 52000,
+    "2025": 51000
+  }
+}
